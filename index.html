@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IBD-Control Questionnaire</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <p class="eyebrow">IBD-Control</p>
+        <h1>IBD-Control Questionnaire</h1>
+        <p class="intro">Complete each question, calculate your score, and download a PDF summary.</p>
+      </header>
+
+      <form id="questionnaire" class="questionnaire" novalidate>
+        <section class="question-block" id="question-q1" data-question-id="q1" data-required="true">
+          <div class="question-copy">
+            <p class="section-prompt">Do you believe that:</p>
+            <h2><span>1.</span> Your IBD has been well controlled in the past two weeks?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Your IBD has been well controlled in the past two weeks?</legend>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q1" value="q1-1" data-score="2" data-colour="green" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q1" value="q1-2" data-score="0" data-colour="red" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q1" value="q1-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q2" data-question-id="q2" data-required="true">
+          <div class="question-copy">
+            <p class="section-prompt">Do you believe that:</p>
+            <h2><span>2.</span> Your current treatment is useful in controlling your IBD?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Your current treatment is useful in controlling your IBD?</legend>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q2" value="q2-1" data-score="2" data-colour="green" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q2" value="q2-2" data-score="0" data-colour="red" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q2" value="q2-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q2" value="q2-4" data-score="1" data-colour="amber" data-label="Not taking any treatment">
+              <span>Not taking any treatment</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q3" data-question-id="q3" data-required="true">
+          <div class="question-copy">
+            <p class="section-prompt">Over the past two weeks:</p>
+            <h2><span>3.</span> Have your bowel symptoms been getting worse, getting better or not changed?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Have your bowel symptoms been getting worse, getting better or not changed?</legend>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q3" value="q3-1" data-score="0" data-colour="green" data-label="Better">
+              <span>Better</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q3" value="q3-2" data-score="0" data-colour="black" data-label="Same">
+              <span>Same</span>
+            </label>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q3" value="q3-3" data-score="0" data-colour="red" data-label="Worse">
+              <span>Worse</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q4" data-question-id="q4" data-required="true">
+          <div class="question-copy">
+            <p class="section-prompt">In the past two weeks, did you:</p>
+            <h2><span>4.</span> Miss any planned activities because of IBD?</h2>
+            <p class="guidance-note">(e.g. attending school/college, going to work or a social event)</p>
+          </div>
+          <fieldset>
+            <legend class="sr-only">Miss any planned activities because of IBD?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q4" value="q4-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q4" value="q4-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q4" value="q4-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q5" data-question-id="q5" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>5.</span> Wake up at night because of symptoms of IBD?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Wake up at night because of symptoms of IBD?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q5" value="q5-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q5" value="q5-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q5" value="q5-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q6" data-question-id="q6" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>6.</span> Suffer from significant pain or discomfort?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Suffer from significant pain or discomfort?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q6" value="q6-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q6" value="q6-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q6" value="q6-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q7" data-question-id="q7" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>7.</span> Often feel lacking in energy (fatigued)?</h2>
+            <p class="guidance-note">(by &#x27;often&#x27; we mean more than half of the time)</p>
+          </div>
+          <fieldset>
+            <legend class="sr-only">Often feel lacking in energy (fatigued)?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q7" value="q7-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q7" value="q7-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q7" value="q7-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q8" data-question-id="q8" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>8.</span> Feel anxious or depressed because of your IBD?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Feel anxious or depressed because of your IBD?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q8" value="q8-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q8" value="q8-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q8" value="q8-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q9" data-question-id="q9" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>9.</span> Think you needed a change to your treatment?</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Think you needed a change to your treatment?</legend>
+            <label class="option" data-colour="red">
+              <input type="radio" name="q9" value="q9-1" data-score="0" data-colour="red" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="green">
+              <input type="radio" name="q9" value="q9-2" data-score="2" data-colour="green" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="amber">
+              <input type="radio" name="q9" value="q9-3" data-score="1" data-colour="amber" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q10" data-question-id="q10" data-required="true">
+          <div class="question-copy">
+            <p class="section-prompt">At your next clinic visit, would you like to discuss:</p>
+            <h2><span>10.</span> Alternative types of drug for controlling IBD</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Alternative types of drug for controlling IBD</legend>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q10" value="q10-1" data-score="0" data-colour="black" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q10" value="q10-2" data-score="0" data-colour="black" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q10" value="q10-3" data-score="0" data-colour="black" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q11" data-question-id="q11" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>11.</span> Ways to adjust your own treatment</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Ways to adjust your own treatment</legend>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q11" value="q11-1" data-score="0" data-colour="black" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q11" value="q11-2" data-score="0" data-colour="black" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q11" value="q11-3" data-score="0" data-colour="black" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q12" data-question-id="q12" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>12.</span> Side effects or difficulties with using your medicines</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">Side effects or difficulties with using your medicines</legend>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q12" value="q12-1" data-score="0" data-colour="black" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q12" value="q12-2" data-score="0" data-colour="black" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q12" value="q12-3" data-score="0" data-colour="black" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+        <section class="question-block" id="question-q13" data-question-id="q13" data-required="true">
+          <div class="question-copy">
+            
+            <h2><span>13.</span> New symptoms that have developed since your last visit</h2>
+            
+          </div>
+          <fieldset>
+            <legend class="sr-only">New symptoms that have developed since your last visit</legend>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q13" value="q13-1" data-score="0" data-colour="black" data-label="Yes">
+              <span>Yes</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q13" value="q13-2" data-score="0" data-colour="black" data-label="No">
+              <span>No</span>
+            </label>
+            <label class="option" data-colour="black">
+              <input type="radio" name="q13" value="q13-3" data-score="0" data-colour="black" data-label="Not Sure">
+              <span>Not Sure</span>
+            </label>
+          </fieldset>
+        </section>
+      </form>
+
+      <section class="results" aria-live="polite">
+        <div>
+          <p class="score-label">YOUR SCORE</p>
+          <p id="score-value" class="score-value">Complete all required questions</p>
+        </div>
+        <button id="download-pdf" class="button" type="button" disabled>Download PDF</button>
+      </section>
+
+      <footer class="site-footer">
+        <p>Patient-reported outcome measures should not be used alone to make decisions about self-care or medical treatment.</p>
+        <p>© Keith Bodger (University of Liverpool), 2014.</p>
+        <p><a href="https://www.ibd-control-questionnaire.com">For more information, visit: www.ibd-control-questionnaire.com</a></p>
+      </footer>
+    </main>
+
+    <script>
+      const questions = [
+        {
+                "id": "q1",
+                "number": 1,
+                "sectionPrompt": "Do you believe that:",
+                "text": "Your IBD has been well controlled in the past two weeks?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q2",
+                "number": 2,
+                "sectionPrompt": "Do you believe that:",
+                "text": "Your current treatment is useful in controlling your IBD?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        },
+                        {
+                                "order": 4,
+                                "label": "Not taking any treatment",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not taking any treatment"
+                        }
+                ]
+        },
+        {
+                "id": "q3",
+                "number": 3,
+                "sectionPrompt": "Over the past two weeks:",
+                "text": "Have your bowel symptoms been getting worse, getting better or not changed?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Better",
+                                "score": 0,
+                                "colour": "green",
+                                "pdfLabel": "Better"
+                        },
+                        {
+                                "order": 2,
+                                "label": "Same",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Same"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Worse",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Worse"
+                        }
+                ]
+        },
+        {
+                "id": "q4",
+                "number": 4,
+                "sectionPrompt": "In the past two weeks, did you:",
+                "text": "Miss any planned activities because of IBD?",
+                "guidance": "(e.g. attending school/college, going to work or a social event)",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q5",
+                "number": 5,
+                "sectionPrompt": "",
+                "text": "Wake up at night because of symptoms of IBD?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q6",
+                "number": 6,
+                "sectionPrompt": "",
+                "text": "Suffer from significant pain or discomfort?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q7",
+                "number": 7,
+                "sectionPrompt": "",
+                "text": "Often feel lacking in energy (fatigued)?",
+                "guidance": "(by 'often' we mean more than half of the time)",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q8",
+                "number": 8,
+                "sectionPrompt": "",
+                "text": "Feel anxious or depressed because of your IBD?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q9",
+                "number": 9,
+                "sectionPrompt": "",
+                "text": "Think you needed a change to your treatment?",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "red",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 2,
+                                "colour": "green",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 1,
+                                "colour": "amber",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q10",
+                "number": 10,
+                "sectionPrompt": "At your next clinic visit, would you like to discuss:",
+                "text": "Alternative types of drug for controlling IBD",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q11",
+                "number": 11,
+                "sectionPrompt": "",
+                "text": "Ways to adjust your own treatment",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q12",
+                "number": 12,
+                "sectionPrompt": "",
+                "text": "Side effects or difficulties with using your medicines",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        },
+        {
+                "id": "q13",
+                "number": 13,
+                "sectionPrompt": "",
+                "text": "New symptoms that have developed since your last visit",
+                "guidance": "",
+                "required": true,
+                "inputType": "radio",
+                "responses": [
+                        {
+                                "order": 1,
+                                "label": "Yes",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Yes"
+                        },
+                        {
+                                "order": 2,
+                                "label": "No",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "No"
+                        },
+                        {
+                                "order": 3,
+                                "label": "Not Sure",
+                                "score": 0,
+                                "colour": "black",
+                                "pdfLabel": "Not Sure"
+                        }
+                ]
+        }
+];
+
+      const project = {
+        "title": "IBD-Control Questionnaire",
+        "intro": "Complete each question, calculate your score, and download a PDF summary.",
+        "scoreLabel": "YOUR SCORE",
+        "pdfFilename": "IBD-Control-8-Summary.pdf",
+        "includePdfDownload": true,
+        "footerPdf": [
+                "Patient-reported outcome measures should not be used alone to make decisions about self-care or medical treatment.",
+                "© Keith Bodger (University of Liverpool), 2014.",
+                "For more information, visit: www.ibd-control-questionnaire.com"
+        ],
+        "scoredQuestionIds": [
+                "q1",
+                "q2",
+                "q4",
+                "q5",
+                "q6",
+                "q7",
+                "q8",
+                "q9"
+        ]
+};
+
+      const form = document.querySelector("#questionnaire");
+      const scoreValue = document.querySelector("#score-value");
+      const pdfButton = document.querySelector("#download-pdf");
+
+      function formatScore(value) {
+        return Number.isInteger(value) ? String(value) : String(Number(value.toFixed(2)));
+      }
+
+      function getSelections() {
+        return questions.map((question) => {
+          const input = form.querySelector(`input[name="${question.id}"]:checked`);
+          if (!input) {
+            return { ...question, answered: false, score: 0, colour: "", label: "" };
+          }
+          return {
+            ...question,
+            answered: true,
+            score: Number(input.dataset.score),
+            colour: input.dataset.colour,
+            label: input.dataset.label
+          };
+        });
+      }
+
+      function updateState() {
+        document.querySelectorAll(".option").forEach((option) => {
+          option.classList.toggle("is-selected", option.querySelector("input").checked);
+        });
+
+        const selections = getSelections();
+        const requiredQuestions = selections.filter((item) => item.required);
+        const answeredRequired = requiredQuestions.filter((item) => item.answered).length;
+        const isComplete = answeredRequired === requiredQuestions.length;
+        const total = selections.reduce((sum, item) => sum + item.score, 0);
+
+        scoreValue.textContent = isComplete ? formatScore(total) : "Complete all required questions";
+        scoreValue.classList.toggle("is-complete", isComplete);
+        if (pdfButton) {
+          pdfButton.disabled = !isComplete;
+        }
+      }
+
+      function pdfEscape(value) {
+        return String(value).replace(/[\()]/g, "\$&").replace(/\r?\n/g, " ");
+      }
+
+      function wrapPdfLine(line, limit = 82) {
+        const words = String(line).split(" ");
+        const lines = [];
+        let current = "";
+        words.forEach((word) => {
+          const next = current ? `${current} ${word}` : word;
+          if (next.length > limit && current) {
+            lines.push(current);
+            current = word;
+          } else {
+            current = next;
+          }
+        });
+        if (current) {
+          lines.push(current);
+        }
+        return lines.length ? lines : [""];
+      }
+
+      function buildPdf(lines) {
+        const objects = [];
+        const renderedLines = lines.flatMap((line) => wrapPdfLine(line));
+        const pageCommands = [
+          "BT",
+          "/F1 17 Tf",
+          "54 782 Td",
+          `(${pdfEscape(renderedLines[0] || project.title)}) Tj`,
+          "/F1 10 Tf"
+        ];
+
+        renderedLines.slice(1, 38).forEach((line, index) => {
+          pageCommands.push(`0 -${index === 0 ? 32 : 16} Td`);
+          pageCommands.push(`(${pdfEscape(line)}) Tj`);
+        });
+        pageCommands.push("ET");
+
+        const content = pageCommands.join("\n");
+        objects.push("<< /Type /Catalog /Pages 2 0 R >>");
+        objects.push("<< /Type /Pages /Kids [3 0 R] /Count 1 >>");
+        objects.push("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>");
+        objects.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>");
+        objects.push(`<< /Length ${content.length} >>
+stream
+${content}
+endstream`);
+
+        let pdf = "%PDF-1.4\n";
+        const offsets = [0];
+        objects.forEach((object, index) => {
+          offsets.push(pdf.length);
+          pdf += `${index + 1} 0 obj
+${object}
+endobj
+`;
+        });
+        const xrefOffset = pdf.length;
+        pdf += `xref
+0 ${objects.length + 1}
+0000000000 65535 f 
+`;
+        offsets.slice(1).forEach((offset) => {
+          pdf += `${String(offset).padStart(10, "0")} 00000 n 
+`;
+        });
+        pdf += `trailer
+<< /Size ${objects.length + 1} /Root 1 0 R >>
+startxref
+${xrefOffset}
+%%EOF`;
+        return new Blob([pdf], { type: "application/pdf" });
+      }
+
+      function downloadPdf() {
+        const selections = getSelections();
+        if (selections.some((item) => item.required && !item.answered)) {
+          return;
+        }
+
+        const total = selections.reduce((sum, item) => sum + item.score, 0);
+        const lines = [
+          project.title,
+          `${project.scoreLabel}: ${formatScore(total)}`,
+          `Generated: ${new Date().toLocaleDateString("en-GB")}`,
+          "",
+          ...selections.flatMap((item) => [
+            `${item.number}. ${item.text}`,
+            `Answer: ${item.label}`,
+            `Score: ${formatScore(item.score)} (${item.colour})`,
+            ""
+          ]),
+          ...project.footerPdf
+        ];
+
+        const url = URL.createObjectURL(buildPdf(lines));
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = project.pdfFilename;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      form.addEventListener("change", (event) => {
+        if (!event.target.matches("input[type='radio']")) {
+          return;
+        }
+        updateState();
+
+        const currentBlock = event.target.closest(".question-block");
+        const nextBlock = currentBlock.nextElementSibling;
+        if (nextBlock && nextBlock.classList.contains("question-block")) {
+          nextBlock.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      if (pdfButton) {
+        pdfButton.addEventListener("click", downloadPdf);
+      }
+      updateState();
+
+    </script>
+  </body>
+</html>
